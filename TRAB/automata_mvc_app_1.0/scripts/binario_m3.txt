@@ -1,0 +1,15 @@
+
+# Exemplo de automato em .txt (DFA)
+TYPE: DFA
+NAME: binario_multiplo_de_3
+ALPHABET: 0,1
+STATES: q0,q1,q2
+START: q0
+ACCEPTING: q0
+TRANSITIONS:
+q0,0->q0
+q0,1->q1
+q1,0->q2
+q1,1->q0
+q2,0->q1
+q2,1->q2

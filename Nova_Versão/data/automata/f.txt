@@ -1,0 +1,15 @@
+# Autômato base gerado pelo sistema
+# Nome: f
+# Tipo: AFD
+# Exemplo de DFA:
+TYPE: DFA
+NAME: f
+ALPHABET: 0,1
+STATES: q0,q1
+START: q0
+ACCEPTING: q1
+TRANSITIONS:
+q0,0->q0
+q0,1->q1
+q1,0->q1
+q1,1->q1
